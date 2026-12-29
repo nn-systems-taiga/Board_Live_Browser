@@ -1,14 +1,14 @@
-# Board_Live_Browser（BLB）
+# Board_Live_Browser(BLB)
 
 表示中のWebページに、レイヤー式の描画ボードを重ねるWindows向けツールです。
 1つのウィンドウで「ボード」と「ブラウザ」を切り替えて使います。
 ボードに描いている間も、背面のサイト（AIチャットなど）は動き続けます。
 
 > **本ソフトウェアは独自ライセンス（[LICENSE](./LICENSE)）のもとで公開しています。**
-> 商用利用は許可していますが、改変・再配布には制限があります。
-> **ご利用前に必ず [LICENSE](./LICENSE) の全文をお読みください。**
-> This software is distributed under a custom license. Commercial use is permitted,
-> but modification and redistribution are restricted.
+> 商用利用は許可していますが、改変・再配布には制限があります。**ご利用前に必ず [LICENSE](./LICENSE) の全文をお読みください。**
+> This software is distributed under a custom license. Commercial use is permitted, but modification and redistribution are restricted. **Please read [LICENSE](./LICENSE) in full before use.**
+
+---
 
 ## 主な機能
 - ペン（筆圧対応）、消しゴム、レイヤー（最大100枚）
@@ -31,14 +31,11 @@ npmパッケージのインストールは不要です。
 4. 右上の「設定」で、最初に開くURLを指定します。
 
 操作方法は、画面右上の「ヘルプ」で確認できます。
-ダウンロードしたバッチの実行時に、Windowsの警告が出る場合があります。
-内容を確認してから実行してください。
+ダウンロードしたバッチの実行時に、Windowsの警告が出る場合があります。内容を確認してから実行してください。
 
 ### ブックマークから起動する（任意）
-`Auto_Start_BLB_Server_Setting.bat` を実行し、
-`http://127.0.0.1:8765/` をブックマークします。
-Windowsのスタートアップに登録されます。
-解除は `Auto_Start_BLB_Server_Release.bat` です。
+`Auto_Start_BLB_Server_Setting.bat` を実行し、`http://127.0.0.1:8765/` をブックマークします。
+Windowsのスタートアップに登録されます。解除は `Auto_Start_BLB_Server_Release.bat` です。
 
 ## ご利用上の注意
 - BLBは開いたWebページに自身の画面を組み込みます。サイトによっては表示が崩れます。
@@ -49,16 +46,26 @@ Windowsのスタートアップに登録されます。
 - サーバ方式に認証はありません。同じPCのプログラムから起動と停止を要求できます。
 - 会社の規定でリモートデバッグ、スタートアップ登録、ローカルサーバが禁止されている場合は、該当する機能を使わないでください。
 
+## ライセンス
+本ソフトウェアは独自のカスタムライセンスのもとで公開されています。要点は次のとおりですが、**正式な条件は必ず [LICENSE](./LICENSE) の全文でご確認ください**。
+
+- 頒布された形のまま使用する場合に限り、商用・非商用を問わず利用できます。
+- 改変版・複製物を第三者へ再配布・公開することはできません。
+- 本ソフトウェアは無保証で提供され、利用によって生じたいかなる損害についても作者は責任を負いません。
+
 ## 免責事項
-本ソフトウェアは無保証です。利用によって生じた損害について、作者は責任を負いません。
-詳細は [LICENSE](./LICENSE) をご確認ください。
+本ソフトウェアの利用によって生じた直接的・間接的な損害について、作者は一切の責任を負いません。詳細は [LICENSE](./LICENSE) の免責事項（Disclaimer of Warranty / Limitation of Liability）をご確認ください。
 
 ## お問い合わせ・不具合報告
-不具合はIssueで報告できますが、対応はお約束できません。
-Pull Requestは受け付けておりません。
+不具合報告はIssueにてお願いします。本リポジトリのライセンス方針上、Pull Requestは受け付けておりませんのでご了承ください。
 
 ## 開発について
-AIの支援を受けて開発しました。ver0.0で開発完了とし、追加開発の予定はありません。
+本ソフトウェアは、AIの支援を受けて開発したものです。開発にあたっては、約1週間にわたり、仕様設計・デザイン方針・コーディング技法の指示、および必要箇所の直接修正を作者自身が重ねながら進めました。
 
-Google Chrome、Microsoft Edge、Windows、Node.jsは各権利者の商標です。
-本ソフトウェアは各社の公式製品ではありません。
+AIをただ結果を出す道具として使うのではなく、試行錯誤を重ねながら一緒に手を動かす感覚で開発しました。今後も同様のスタイルで開発を続けていく予定です。
+
+なお、本ソフトウェアはver0.0をもって開発完了とし、追加開発の予定はありません。
+
+---
+
+Google Chrome、Microsoft Edge、Windows、Node.jsは各権利者の商標です。本ソフトウェアは各社の公式製品ではありません。
