@@ -25,36 +25,48 @@ BLB（Board_Live_Browser）は、表示中のWebページに、レイヤー式�
 - Node.js
 - Google Chrome または Microsoft Edge
 
-## 導入方法（手動導入）
-1. 本リポジトリの「Code → Download ZIP」からダウンロードします。
-2. ZIPを展開し、ファイルを**すべて同じフォルダー内**に配置します。
-3. Node.jsがない場合は、`Install_Node.bat` を実行するか、[Node.js公式サイト](https://nodejs.org)からLTS版を導入します。
+## 導入方法
+1. 本リポジトリの「Code → Download ZIP」からダウンロードして展開します。
+2. Node.jsがない場合は、`Install_Node.bat` を実行するか、[Node.js公式サイト](https://nodejs.org)からLTS版を導入します。
+3. `Start_BLB.bat` を実行すると起動します。
 
-| ファイル | 役割 |
-|---|---|
-| `Board_Live_Browser.html` / `.css` / `.js` | 本体（必須） |
-| `Start_BLB.bat` | 起動 |
-| `Auto_Start_BLB_Server_Setting.bat` | 自動起動の登録 |
-| `Auto_Start_BLB_Server_Release.bat` | 自動起動の解除 |
-| `Install_Node.bat` / `Uninstall_Node.bat` | Node.jsの導入と削除 |
+ダウンロードしたバッチの実行時に、Windowsの警告が出る場合があります。内容を確認してから実行してください。
 
-### ファイルのエンコードについて
-ファイルを編集・保存する場合は、文字コードに注意してください。
+## 手動導入（ダウンロードできない環境向け）
+ファイルのダウンロードが制限されている場合は、各ファイルの内容をコピー＆ペーストして作成できます。
 
+1. 本リポジトリでファイルを開き、内容をコピーします。
+2. メモ帳などに貼り付け、**同じファイル名**で保存します。
+3. すべて**同じフォルダー内**に保存します。
+
+| ファイル | 役割 | 必要性 |
+|---|---|---|
+| `Board_Live_Browser.html` | 画面の部品 | 必須 |
+| `Board_Live_Browser.css` | 見た目 | 必須 |
+| `Board_Live_Browser.js` | 動作 | 必須 |
+| `Start_BLB.bat` | 起動 | 任意 |
+| `Auto_Start_BLB_Server_Setting.bat` | 自動起動の登録 | 任意 |
+| `Auto_Start_BLB_Server_Release.bat` | 自動起動の解除 | 任意 |
+| `Install_Node.bat` | Node.jsの導入 | 任意 |
+| `Uninstall_Node.bat` | Node.jsの削除 | 任意 |
+
+バッチを使わない場合は、フォルダー内で `node Board_Live_Browser.js` を実行して起動します。
+
+### 保存時の文字コード
 | ファイル | 文字コード | 改行コード |
 |---|---|---|
-| `.html` / `.css` / `.js` | **UTF-8（BOMなし）** | 変更しない |
+| `.html` / `.css` / `.js` | **UTF-8（BOMなし）** | CRLF / LF |
 | `.bat` | **ANSI（Shift_JIS）** | **CRLF** |
 
-バッチをUTF-8で保存すると、文字化けや動作不良の原因になります。
+バッチはほかのファイルと文字コードが異なります。UTF-8で保存すると、文字化けや動作不良の原因になります。
+メモ帳で保存する場合は、「ファイルの種類」を「すべてのファイル」にし、バッチは「エンコード」を「ANSI」にしてください。
 
 ## 使い方
-1. `Start_BLB.bat` を実行します（Edgeを優先する場合は `Start_BLB.bat edge`）。
+1. `Start_BLB.bat` で起動します（Edgeを優先する場合は `Start_BLB.bat edge`）。
 2. 右上の「設定」で、最初に開くURLを指定します。
 3. 「ボード」と「ブラウザ」を切り替えて使います（Alt+Bでも切り替えられます）。
 
 操作方法は、画面右上の「ヘルプ」で確認できます。
-ダウンロードしたバッチの実行時に、Windowsの警告が出る場合があります。内容を確認してから実行してください。
 
 ### ブックマークから起動する（任意）
 `Auto_Start_BLB_Server_Setting.bat` を実行し、`http://127.0.0.1:8765/` をブックマークします。
